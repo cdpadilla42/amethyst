@@ -1,6 +1,6 @@
 # Amethyst
 
-Amethyst is an illustrative tap essay, set to looping 3D visual developed in Blender with Drum and Bass music from the [album of the same name](https://letsgochris.bandcamp.com/album/amethyst). Inspired by [Robin Sloan's app Fish](https://www.robinsloan.com/fish/)
+Amethyst is an illustrative tap essay, set to looping 3D visual developed in Blender with Drum and Bass music from the [album of the same name](https://letsgochris.bandcamp.com/album/amethyst). Inspired by [Robin Sloan's app Fish](https://www.robinsloan.com/fish/). Music produced with Logic Pro, featuring the [Alter/Ego Vocaloid Synth](https://www.plogue.com/products/alter-ego.html).
 
 [Play Amethyst](https://www.chrisdpadilla.com/amethyst-zone)
 
