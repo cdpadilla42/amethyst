@@ -1,0 +1,142 @@
+body {
+  background-color: #292f36;
+  color: #ccc;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  font-family: system-ui;
+  margin: 0;
+}
+
+/* Album Story */
+
+.album-story {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-direction: column;
+  position: relative;
+}
+
+.album-story-page {
+  flex-grow: 1;
+  flex-basis: 100%;
+}
+
+.album-story-video,
+.album-story-play-button-container,
+.album-story-bg-image {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.album-story-bg-image {
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+}
+
+.album-story-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1rem;
+  border: none;
+  background-color: transparent;
+  color: #fff;
+  font: bold 4rem system-ui;
+  transition: background-color 0.4s ease;
+}
+
+.album-story-play:hover {
+  background-color: rgba(0, 0, 0, 0);
+  color: rgba(0, 0, 0, 1);
+  cursor: pointer;
+}
+
+.fade-enter {
+  opacity: 0;
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transition: opacity 2000ms;
+}
+
+.fade-exit {
+  opacity: 1;
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transition: opacity 2000ms;
+}
+
+.fade-slow-enter {
+  opacity: 0;
+}
+
+.fade-slow-enter-active {
+  opacity: 1;
+  transition: opacity 4000ms;
+}
+
+.fade-slow-exit {
+  opacity: 1;
+}
+
+.fade-slow-exit-active {
+  opacity: 0;
+  transition: opacity 4000ms;
+}
+
+/* Tap Essay */
+
+.tap-essay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 5;
+  font-family: 'Charm', serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.2rem;
+  line-height: 1.8rem;
+  transition: background-color 2000ms linear;
+}
+
+.tap-essay p {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 80vw;
+  max-width: 600px;
+  font-size: 1rem;
+}
+
+.tap-essay span {
+  transition: color 2000ms linear;
+}
+@media all and (min-width: 800px) {
+  .tap-essay {
+    font-size: 2rem;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0.2rem;
+    line-height: 3rem;
+  }
+  .tap-essay p {
+    white-space: pre-line;
+    font-size: 2rem;
+  }
+}
