@@ -6,7 +6,7 @@ Amethyst is an illustrative tap essay, set to looping 3D visual developed in Ble
 
 [![A still from Amethyst](https://padilla-media.s3.amazonaws.com/blog/images/LiquidDnBHorizontalImage.jpg)](https://amethyst.chrisdpadilla.com/)
 
-This standalone React and Vite app was extracted from [chrisdpadilla.com](https://github.com/cdpadilla42/chrisdpadilla.com/tree/b31b45ded49273b2391dbb0088b743b65caeb6d5). It uses the original S3-hosted audio, video, and background images.
+A standalone React and Vite app with S3-hosted audio, video, and background images.
 
 ## Run locally
 
