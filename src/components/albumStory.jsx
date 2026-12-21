@@ -93,7 +93,7 @@ const AlbumStory = ({
                   play
                 </button>
                 <p id="album-story-audio-note" className="album-story-audio-note">
-                  (Audio Included, Turn Sound On)
+                  (audio included, turn sound on)
                 </p>
               </div>
             </CSSTransition>
